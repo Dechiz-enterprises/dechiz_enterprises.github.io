@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De-Chiz Enterprises | Group Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap');
+
+        :root {
+            --gold: #D4AF37;
+            --black: #050505;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--black);
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, .gold-text {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            letter-spacing: -0.02em;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at center, #1a1a1a 0%, #050505 100%);
+        }
+
+        .border-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            opacity: 0.3;
+        }
+
+        .brand-card {
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            background: rgba(255, 255, 255, 0.01);
+            transition: all 0.5s ease;
+        }
+
+        .brand-card:hover {
+            background: rgba(212, 175, 55, 0.03);
+            border-color: var(--gold);
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: var(--gold);
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .gold-pill {
+            background: linear-gradient(135deg, #D4AF37 0%, #AA8439 100%);
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Minimalist Header -->
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-sm border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 h-24 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-black gold-text tracking-widest">DE-CHIZ</span>
+                <span class="text-[8px] tracking-[0.5em] text-gray-500 uppercase">Enterprises Group</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-[10px] uppercase tracking-[0.3em] font-bold">
+                <a href="#about" class="nav-link hover:text-gold">Heritage</a>
+                <a href="#home-gadgets" class="nav-link hover:text-gold">Electronics</a>
+                <a href="#subsidiaries" class="nav-link hover:text-gold">Portfolio</a>
+                <a href="tel:08021532981" class="gold-pill px-5 py-2 rounded-full font-black text-[9px]">Direct Inquiry</a>
+            </div>
+            <div class="md:hidden">
+                <a href="tel:08021532981" class="text-gold border border-gold/30 px-4 py-2 rounded-full text-[10px] font-bold">CALL</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Executive Hero -->
+    <section id="about" class="hero-gradient min-h-screen flex items-center justify-center text-center px-6">
+        <div class="max-w-3xl">
+            <div class="mb-8 inline-block">
+                <div class="w-12 h-1 bg-gold mx-auto mb-4"></div>
+                <p class="text-[10px] uppercase tracking-[0.6em] text-gold font-bold">Lagos • Global</p>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-8 italic">Excellence as a Standard.</h1>
+            <p class="text-gray-400 text-lg md:text-xl font-light max-w-2xl mx-auto leading-relaxed italic">
+                De-Chiz Enterprises is a diversified conglomerate committed to international trade, artisanal manufacturing, and premium service delivery.
+            </p>
+            <div class="mt-16 border-line w-full"></div>
+        </div>
+    </section>
+
+    <!-- Home Gadgets Section (Updated per request) -->
+    <section id="home-gadgets" class="py-32 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Home Gadgets & Technology</h2>
+                    <p class="text-gray-400 mb-8 font-light">
+                        Our import division specializes in high-performance household electronics. We bridge the gap between global technology hubs and your home, providing original Deep Freezers, Televisions, and essential Smart Home appliances built for durability and excellence.
+                    </p>
+                    <div class="flex items-center gap-4 text-gold text-xs font-bold uppercase tracking-widest">
+                        <span>Deep Freezers</span>
+                        <span class="w-1 h-1 bg-gray-700 rounded-full"></span>
+                        <span>Smart TVs</span>
+                        <span class="w-1 h-1 bg-gray-700 rounded-full"></span>
+                        <span>Home Tech</span>
+                    </div>
+                    <div class="mt-10">
+                        <a href="tel:08021532981" class="text-gold font-bold text-sm underline decoration-2 underline-offset-8 uppercase tracking-widest">Call for Pricing</a>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="aspect-square bg-white/5 flex items-center justify-center rounded-sm border border-white/5">
+                        <i class="fa-solid fa-snowflake text-gold/20 text-4xl"></i>
+                    </div>
+                    <div class="aspect-square bg-white/5 flex items-center justify-center rounded-sm border border-white/5">
+                        <i class="fa-solid fa-tv text-gold/20 text-4xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local Brands Section -->
+    <section id="subsidiaries" class="py-32 px-6 bg-[#080808]">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-20">
+                <h2 class="text-3xl font-bold mb-2">Our Portfolio</h2>
+                <p class="text-gray-500 text-sm uppercase tracking-widest font-bold">Local Brands & Manufacturing</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/10 border border-white/10">
+                
+                <!-- 01 Blessing's Snacks -->
+                <div class="brand-card p-12 bg-black">
+                    <p class="text-gold text-[10px] font-bold tracking-widest mb-4">01</p>
+                    <h3 class="text-2xl font-bold mb-6">Blessing's Snacks</h3>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">
+                        Wholesale and retail providers of professional catering products and premium event services. A leader in snack distribution and commercial culinary solutions across the region.
+                    </p>
+                    <a href="tel:08021532981" class="text-gold text-[10px] font-bold uppercase tracking-widest">Inquire</a>
+                </div>
+
+                <!-- 02 Simble's Organics -->
+                <div class="brand-card p-12 bg-black">
+                    <p class="text-gold text-[10px] font-bold tracking-widest mb-4">02</p>
+                    <h3 class="text-2xl font-bold mb-6">Simble's Organics</h3>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">
+                        Specialized skincare and maintenance products. We combine organic formulations with professional service delivery for the premium beauty, hygiene, and wellness sector.
+                    </p>
+                    <a href="tel:08021532981" class="text-gold text-[10px] font-bold uppercase tracking-widest">Inquire</a>
+                </div>
+
+                <!-- 03 JG's Perfume and Oils -->
+                <div class="brand-card p-12 bg-black">
+                    <p class="text-gold text-[10px] font-bold tracking-widest mb-4">03</p>
+                    <h3 class="text-2xl font-bold mb-6">JG's Perfume and Oils</h3>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">
+                        An artisanal fragrance house. We blend long-lasting, oil-based signature scents designed for longevity, distinction, and the sophisticated individual.
+                    </p>
+                    <a href="tel:08021532981" class="text-gold text-[10px] font-bold uppercase tracking-widest">Inquire</a>
+                </div>
+
+                <!-- 04 Love Fresh -->
+                <div class="brand-card p-12 bg-black">
+                    <p class="text-gold text-[10px] font-bold tracking-widest mb-4">04</p>
+                    <h3 class="text-2xl font-bold mb-6">Love Fresh</h3>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">
+                        The "Rich & Tasty" standard in artisanal baking. Premium milky fried bread, produced daily without bromate or saccharine for health-conscious consumers.
+                    </p>
+                    <a href="tel:08021532981" class="text-gold text-[10px] font-bold uppercase tracking-widest">Inquire</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Footer / Contact -->
+    <section id="contact" class="py-32 px-6 border-t border-white/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-12 italic underline decoration-gold/30 underline-offset-8">Direct Consultation</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div class="text-center">
+                    <p class="text-gray-500 text-[10px] uppercase tracking-widest mb-2 font-bold">Line One</p>
+                    <a href="tel:08021532981" class="text-2xl font-bold hover:text-gold transition">08021532981</a>
+                </div>
+                
+                <div class="text-center">
+                    <p class="text-gray-500 text-[10px] uppercase tracking-widest mb-2 font-bold">Line Two</p>
+                    <a href="tel:09160909861" class="text-2xl font-bold hover:text-gold transition">09160909861</a>
+                </div>
+
+                <div class="text-center">
+                    <p class="text-gray-500 text-[10px] uppercase tracking-widest mb-2 font-bold">Regional Office</p>
+                    <p class="text-2xl font-bold italic">Lagos, Nigeria</p>
+                </div>
+            </div>
+            
+            <div class="mt-24 text-[10px] text-gray-600 uppercase tracking-[0.5em] font-bold">
+                De-Chiz Enterprises © 2024
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
+
